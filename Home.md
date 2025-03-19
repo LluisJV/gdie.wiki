@@ -1,0 +1,19 @@
+# Wiki España desde Casa
+
+## Introducción
+El código de este repositorio de GitHub corresponde a una Web-App llamada 'España desde Casa', donde el usuario puede acceder a reproductores multimedias interactivos de las principales ciudades españolas (Madrid, Barcelona, Valencia y Palma) con funcionalidades de inteligencia artificial integradas.
+
+Cada video sirve como un tour guiado de la ciudad en cuestión, mostrando los lugares más emblemáticos y relevantes. Disponen de subtítulos y explicaciones detalladas en Español, Catalán y Inglés para hacer el contenido más accesible. Finalmente, a la derecha del video se encuentra un mapa donde, en tiempo real, se ubica donde está aquello que se muestra en el video.
+
+## Vtts
+Dentro del proyecto disponemos de 28 archivos vtt. Cada ciudad tiene 7 archivos: 3 para subtítulos en los diferentes idiomas, 3 para las explicaciones detalladas en los diferentes idiomas y 1 para las ubicaciones en el mapa. Los timestamps de los archivos permiten dar la información en tiempo real de forma precisa.
+
+## Herramientas IA
+Para realizar la transcripción de los videos hemos utilizado Google Gemini, el cual mediante capturas de los videos identificaba que lugares eran. A partir de esa información, con ChatGPT hemos podido generar los archivos vtt. Las ubicaciones de los lugares también nos lo aportaba ChatGPT en cuestión.
+
+## Apis
+Utilizamos una API de OpenStreetMap para mostrar las ubicaciones en tiempo real.
+
+## Calidad y formato de video
+Los videos disponen de tres calidades: 4k, 1080p y 480p. Además, están tanto en formato mp4 como en webm para asegurar de que todos los navegadores puedan reproducir los videos.
+
