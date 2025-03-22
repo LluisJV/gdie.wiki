@@ -17,3 +17,6 @@ Utilizamos una API de OpenStreetMap para mostrar las ubicaciones en tiempo real.
 ## Calidad y formato de video
 Los videos disponen de tres calidades: 4k, 1080p y 480p. Además, están tanto en formato mp4 como en webm para asegurar de que todos los navegadores puedan reproducir los videos.
 
+## Reproductor de video
+Inicialmente, utilizamos el reproductor Playr. Sin embargo, para poder cambiar la calidad sin necesidad de refrescar el video, tuvimos que migrar a Video.js.
+
