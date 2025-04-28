@@ -33,9 +33,12 @@ Los videos disponen de tres calidades: 4k, 1080p y 480p. Además, están tanto e
 Inicialmente, utilizamos el reproductor Playr. Sin embargo, para poder cambiar la calidad sin necesidad de refrescar el video, tuvimos que migrar a Video.js.
 
 ## Text To Speech
+La funcionalidad de Text-to-Speech (TTS) permite leer en voz alta los subtítulos de los vídeos, mejorando la accesibilidad. Esta integrado dentro del propio reproductor de vídeo (Video.js) como un botón para que el usuario pueda activarlo y desactivarlo.
 
 ## Cuestionario Interactivo
+Este cuestionario interactivo recomienda una de las cuatro ciudades españolas disponibles en la web-app basado en los gustos de los usuarios.
 
-## Mando a Distáncia
+El cuestionario está formado por 5 preguntas, mostrando una barra de progreso para representar cuantas preguntas se han respondido. Una vez se haya finalizado la encuesta, se muestra una pantalla de carga mientras Google Gemini genera la recomendación con una justificación de porque se ha elegido esa ciudad. Finalmente, la recomendación incluye un enlace directo al vídeo de la ciudad.
 
-
+## Mando a Distancia
+Se ha implementado también un sistema de control remoto en tiempo real entre dispositivos gracias a la tecnología WebSockets (Node.js). El control remoto (el cual se ha registrado previamente en el servidor) es capaz de enviar comandos (play, pausa, volumen, avanzar 10 seg, retroceder 10 seg) mediante emisiones de eventos. El servidor recibe el evento y se lo reenvía al reproductor principal.
