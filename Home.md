@@ -1,5 +1,11 @@
 # Wiki España desde Casa
 
+## Índice
+
+- [Introducción](##Introducción)
+  - [Vtts](##Vtts)
+- [Herramientas IA](#Herramientas IA)
+
 ## Introducción
 El código de este repositorio de GitHub corresponde a una Web-App llamada 'España desde Casa', donde el usuario puede acceder a reproductores multimedias interactivos de las principales ciudades españolas (Madrid, Barcelona, Valencia y Palma) con funcionalidades de inteligencia artificial integradas.
 
@@ -19,4 +25,11 @@ Los videos disponen de tres calidades: 4k, 1080p y 480p. Además, están tanto e
 
 ## Reproductor de video
 Inicialmente, utilizamos el reproductor Playr. Sin embargo, para poder cambiar la calidad sin necesidad de refrescar el video, tuvimos que migrar a Video.js.
+
+## Text To Speech
+
+## Cuestionario Interactivo
+
+## Mando a Distáncia
+
 
