@@ -25,6 +25,8 @@ Para crear los subtítulos de los vídeos hemos utilizado Google Gemini, que, a 
 
 Inicialmente intentamos realizar este proceso directamente con Google AI Studio, configurando un prompt de sistema y definiendo un output en formato JSON para extraer de forma estructurada el nombre del monumento junto con las marcas de tiempo de inicio y fin de cada corte del vídeo. Sin embargo, además de que algunas ubicaciones eran incorrectas (lo que requería una validación manual), las marcas de tiempo no resultaban suficientemente precisas, por lo que finalmente descartamos esta opción.
 
+Finalmente optamos por un enfoque manual: en cada corte del vídeo, capturábamos una imagen que enviábamos a Gemini para identificar el monumento, y luego utilizábamos Google Maps para buscar y verificar las coordenadas de cada ubicación.
+
 ## Apis
 Utilizamos una API de OpenStreetMap para mostrar las ubicaciones en tiempo real. También se utiliza la Web Api SpeechSynthesis para la funcionalidad de TTS en los vídeos.
 
