@@ -23,7 +23,7 @@ Dentro del proyecto disponemos de 28 archivos vtt. Cada ciudad tiene 7 archivos:
 ## Herramientas IA
 Para crear los subtítulos de los vídeos hemos utilizado Google Gemini, que, a partir de capturas de los vídeos, identificaba los lugares mostrados. Con esta información, generamos los archivos VTT utilizando ChatGPT, que también nos proporcionaba las ubicaciones correspondientes.
 
-Inicialmente intentamos realizar este proceso directamente con Google AI Studio, configurando un prompt de sistema para que extrajera el nombre del monumento junto con las marcas de tiempo de inicio y fin de cada corte del vídeo. Sin embargo, además de que algunas ubicaciones eran incorrectas (lo que requería una validación manual), las marcas de tiempo no resultaban suficientemente precisas, por lo que finalmente descartamos esta opción.
+Inicialmente intentamos realizar este proceso directamente con Google AI Studio, configurando un prompt de sistema y definiendo un output en formato JSON para extraer de forma estructurada el nombre del monumento junto con las marcas de tiempo de inicio y fin de cada corte del vídeo. Sin embargo, además de que algunas ubicaciones eran incorrectas (lo que requería una validación manual), las marcas de tiempo no resultaban suficientemente precisas, por lo que finalmente descartamos esta opción.
 
 ## Apis
 Utilizamos una API de OpenStreetMap para mostrar las ubicaciones en tiempo real. También se utiliza la Web Api SpeechSynthesis para la funcionalidad de TTS en los vídeos.
