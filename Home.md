@@ -15,7 +15,7 @@
 ## Introducción
 El código de este repositorio de GitHub corresponde a una Web-App llamada 'España desde Casa', donde el usuario puede acceder a reproductores multimedias interactivos de las principales ciudades españolas (Madrid, Barcelona, Valencia y Palma) con funcionalidades de inteligencia artificial integradas.
 
-Cada video sirve como un tour guiado de la ciudad en cuestión, mostrando los lugares más emblemáticos y relevantes. Disponen de subtítulos (narrados gracias a Text-To-Speech) y explicaciones detalladas en Español, Catalán y Inglés para hacer el contenido más accesible. Finalmente, a la derecha del video se encuentra un mapa donde, en tiempo real, se ubica donde está aquello que se muestra en el video.
+Cada video sirve como un tour guiado de la ciudad en cuestión, mostrando los lugares más emblemáticos y relevantes. Disponen de subtítulos (narrados gracias a Text-To-Speech) y explicaciones detalladas en Español, Catalán y Inglés para hacer el contenido más accesible. Además, debajo de las explicaciones, se disponen de capítulos para que el usuario pueda redirigirse al momento exacto del vídeo que le interese. Finalmente, a la derecha del video se encuentra un mapa donde, en tiempo real, se ubica donde está aquello que se muestra en el video.
 
 ## Vtts
 Dentro del proyecto disponemos de 28 archivos vtt. Cada ciudad tiene 7 archivos: 3 para subtítulos en los diferentes idiomas, 3 para las explicaciones detalladas en los diferentes idiomas y 1 para las ubicaciones en el mapa. Los timestamps de los archivos permiten dar la información en tiempo real de forma precisa.
