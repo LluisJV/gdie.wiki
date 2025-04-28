@@ -2,9 +2,9 @@
 
 ## Índice
 
-- [Introducción](##Introducción)
-- [Vtts](##Vtts)
-- [Herramientas IA](##Herramientas IA)
+- [Introducción](#introducción)
+- [Vtts](#vtts)
+- [Herramientas IA](#herramientas-ia)
 
 ## Introducción
 El código de este repositorio de GitHub corresponde a una Web-App llamada 'España desde Casa', donde el usuario puede acceder a reproductores multimedias interactivos de las principales ciudades españolas (Madrid, Barcelona, Valencia y Palma) con funcionalidades de inteligencia artificial integradas.
