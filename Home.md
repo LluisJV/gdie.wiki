@@ -53,7 +53,7 @@ Este sistema funciona mediante WebSockets, manteniendo una conexión persistente
 
 
 
-## Mejoras después de la presentación
+## Mejoras después de la presentación P2
 
 
 ### Sistema de Salas para Control Remoto
