@@ -51,6 +51,8 @@ También se ha implementado un sistema de control remoto en tiempo real entre di
 
 Este sistema funciona mediante WebSockets, manteniendo una conexión persistente donde uno o más dispositivos pueden conectarse y enviar comandos al servidor en función de las acciones que quieran realizar. De esta forma se mantiene una conexión segura, fiable y con muy baja latencia.
 
+## Mejoras despues de la presentación
+
 ### Sistema de Salas para Control Remoto
 Se ha implementado un sistema de salas que permite emparejar controles remotos con pantallas específicas. Cada vez que se abre una página de reproducción de video, el servidor le asigna automáticamente un código único de 4 dígitos que se muestra visiblemente en la pantalla.
 Para controlar una pantalla específica, el usuario debe ingresar este código en la aplicación de control remoto. Este sistema garantiza que cada control remoto se conecte únicamente a la pantalla deseada, permitiendo que múltiples usuarios utilicen la aplicación simultáneamente sin interferencias entre ellos.
