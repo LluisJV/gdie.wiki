@@ -11,6 +11,7 @@
 - [Text To Speech](#text-to-speech)
 - [Cuestionario Interactivo](#cuestionario-interactivo)
 - [Mando a Distancia](#mando-a-distancia)
+- [Mejoras después de la presentación P2] (#mejoras-despues-de-la-presentacion-P2)
 - [Sistema de Salas para Control Remoto](#sistema-de-salas-para-control-remoto)
 
 ## Introducción
