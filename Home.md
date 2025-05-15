@@ -11,6 +11,7 @@
 - [Text To Speech](#text-to-speech)
 - [Cuestionario Interactivo](#cuestionario-interactivo)
 - [Mando a Distancia](#mando-a-distancia)
+- [Sistema de Salas para Control Remoto](#sistema-de-salas-para-control-remoto)
 
 ## Introducción
 El código de este repositorio de GitHub corresponde a una Web-App llamada 'España desde Casa', donde el usuario puede acceder a reproductores multimedias interactivos de las principales ciudades españolas (Madrid, Barcelona, Valencia y Palma) con funcionalidades de inteligencia artificial integradas.
