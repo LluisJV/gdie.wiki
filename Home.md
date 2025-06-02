@@ -63,3 +63,19 @@ Se ha implementado un sistema de salas que permite emparejar controles remotos c
 Para controlar una pantalla específica, el usuario debe ingresar este código en la aplicación de control remoto. Este sistema garantiza que cada control remoto se conecte únicamente a la pantalla deseada, permitiendo que múltiples usuarios utilicen la aplicación simultáneamente sin interferencias entre ellos.
 
 
+
+## P3
+
+### Streaming Adaptativo
+Hemos aplicado Streaming Adaptativo en DASH y en HLS en la reproducción de vídeo para que la calidad de la misma se adapte dinámicamente a las condiciones de red del usuario.
+
+La selección de formato (DASH o HLS) se realiza dinámicamente desde un menú desplegable (#streamFormat). Al cambiar la opción, se invoca la función changeVideoFormat(format) que:
+
+    1. Pausa la reproducción actual y guarda el momento actual del video.
+
+    2. Carga una nueva fuente de video según el formato seleccionado (DASH, HLS, BLOCKCHAIN (en el caso de Madrid)).
+
+    3. Restaura la reproducción, subtítulos activos y mantiene la experiencia del usuario.
+
+
+
