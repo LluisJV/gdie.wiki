@@ -19,36 +19,40 @@ El código de este repositorio de GitHub corresponde a una Web-App llamada 'Espa
 
 Cada video sirve como un tour guiado de la ciudad en cuestión, mostrando los lugares más emblemáticos y relevantes. Disponen de subtítulos (narrados gracias a Text-To-Speech) y explicaciones detalladas en Español, Catalán y Inglés para hacer el contenido más accesible. Además, debajo de las explicaciones, se disponen de capítulos para que el usuario pueda redirigirse al momento exacto del vídeo que le interese. Finalmente, a la derecha del video se encuentra un mapa donde, en tiempo real, se ubica donde está aquello que se muestra en el video.
 
-## Vtts
+## P1
+
+### Vtts
 Dentro del proyecto disponemos de 28 archivos vtt. Cada ciudad tiene 7 archivos: 3 para subtítulos en los diferentes idiomas, 3 para las explicaciones detalladas en los diferentes idiomas y 1 para las ubicaciones en el mapa. Los timestamps de los archivos permiten dar la información en tiempo real de forma precisa.
 
-## Herramientas IA
+### Herramientas IA
 Para crear los subtítulos de los vídeos hemos utilizado Google Gemini, que, a partir de capturas de los vídeos, identificaba los lugares mostrados. Con esta información, generamos los archivos VTT utilizando ChatGPT, que también nos proporcionaba las ubicaciones correspondientes.
 
 Inicialmente intentamos realizar este proceso directamente con Google AI Studio, configurando un prompt de sistema y definiendo un output en formato JSON para extraer de forma estructurada el nombre del monumento junto con las marcas de tiempo de inicio y fin de cada corte del vídeo. Sin embargo, además de que algunas ubicaciones eran incorrectas (lo que requería una validación manual), las marcas de tiempo no resultaban suficientemente precisas, por lo que finalmente descartamos esta opción.
 
 Finalmente optamos por un enfoque manual: en cada corte del vídeo, capturábamos una imagen que enviábamos a Gemini para identificar el monumento, y luego utilizábamos Google Maps para buscar y verificar las coordenadas de cada ubicación.
 
-## Apis
+### Apis
 Utilizamos una API de OpenStreetMap para mostrar las ubicaciones en tiempo real. También se utiliza la Web Api SpeechSynthesis para la funcionalidad de TTS en los vídeos.
 
-## Calidad y formato de video
+### Calidad y formato de video
 Los videos disponen de tres calidades: 4k, 1080p y 480p. Además, están tanto en formato mp4 como en webm para asegurar de que todos los navegadores puedan reproducir los videos.
 
-## Reproductor de video
+### Reproductor de video
 Inicialmente, utilizamos el reproductor Playr. Sin embargo, para poder cambiar la calidad sin necesidad de refrescar el video, tuvimos que migrar a Video.js.
 
-## Text To Speech
+### Text To Speech
 La funcionalidad de Text-to-Speech (TTS) permite leer en voz alta los subtítulos de los vídeos, mejorando la accesibilidad. Esta integrado dentro del propio reproductor de vídeo (Video.js) como un botón para que el usuario pueda activarlo y desactivarlo.
 
-## Cuestionario Interactivo
+## P2
+
+### Cuestionario Interactivo
 Este cuestionario interactivo recomienda una de las cuatro ciudades españolas disponibles en la web-app, basado en los gustos de los usuarios.
 
 El cuestionario está formado por 5 preguntas, mostrando una barra de progreso para representar cuántas preguntas se han respondido. Una vez finalizada la encuesta, se muestra una pantalla de carga mientras Google Gemini genera la recomendación con una justificación de por qué se ha elegido esa ciudad. Finalmente, la recomendación incluye un enlace directo al vídeo de la ciudad.
 
 Para hacerlo, hemos usado Google AI Studio, una plataforma donde se pueden probar prompts. Hemos definido un output en formato JSON para que las respuestas del modelo siempre sigan una estructura fija. Esta estructura está formada por la ciudad recomendada y una descripción y justificación de la respuesta (para hacer razonar un poco más al modelo y mejorar las respuestas).
 
-## Mando a Distancia
+### Mando a Distancia
 También se ha implementado un sistema de control remoto en tiempo real entre dispositivos gracias a la tecnología WebSockets (Node.js). El control remoto (el cual se ha registrado previamente en el servidor) es capaz de enviar comandos (play, pausa, volumen, avanzar 10 segundos, retroceder 10 segundos) mediante emisiones de eventos. El servidor recibe el evento y se lo reenvía al reproductor principal para que realice la acción.
 
 Este sistema funciona mediante WebSockets, manteniendo una conexión persistente donde uno o más dispositivos pueden conectarse y enviar comandos al servidor en función de las acciones que quieran realizar. De esta forma se mantiene una conexión segura, fiable y con muy baja latencia.
