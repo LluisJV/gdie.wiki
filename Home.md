@@ -107,18 +107,19 @@ Para solucionarlo, se revisó la función changeVideoFormat(format) para asegura
 
 En un inicio, el reproductor no funcionaba correctamente en Firefox debido a un error clave en el código JavaScript (player.js):
 
-    plugin "qualitySelector" does not exist:
-    La configuración del reproductor incluía el plugin qualitySelector: false, que causaba un fallo al no estar el plugin cargado ni necesario. Firefox era más estricto y mostraba el error inmediatamente, impidiendo cargar correctamente el reproductor.
+    plugin "qualitySelector" does not exist
+
+La configuración del reproductor incluía el > plugin qualitySelector: false, que causaba un fallo al no estar el plugin cargado ni necesario. Firefox era más estricto y mostraba el error inmediatamente, impidiendo cargar correctamente el reproductor.
 
 El error fue corregido eliminando la configuración inválida del plugin. Tras ello, el reproductor ya funciona correctamente también en Firefox.
 
 
 
-### API Tokens Google Gemini
+### Gestión segura del API Token de Google Gemini
 
 Anteriormente en la P2, la API key de Google Gemini estaba visible en el código JavaScript del cliente, lo cual no era seguro dado que cualquiera con acceso a la web podía inspeccionar el código y copiar la clave.
 
 Ahora la API key ya no está expuesta públicamente:
 
-1. Se ha movido al código del servidor, donde queda protegida.
-2. Las peticiones que antes iban directamente desde el navegador a Gemini, ahora pasan por el servidor antes de llegar a Gemini.
+1.  Se ha movido al código del servidor, donde queda protegida.
+2.  Las peticiones que antes iban directamente desde el navegador a Gemini, ahora pasan por el servidor antes de llegar a Gemini.
