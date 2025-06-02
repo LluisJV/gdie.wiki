@@ -75,11 +75,9 @@ Hemos aplicado Streaming Adaptativo en DASH y en HLS en la reproducción de víd
 
 La selección de formato (DASH o HLS) se realiza dinámicamente desde un menú desplegable (#streamFormat). Al cambiar la opción, se invoca la función changeVideoFormat(format) que:
 
-    1. Pausa la reproducción actual y guarda el momento actual del video.
-
-    2. Carga una nueva fuente de video según el formato seleccionado (DASH, HLS, BLOCKCHAIN (en el caso de Madrid)).
-
-    3. Restaura la reproducción, subtítulos activos y mantiene la experiencia del usuario.
+1.  Pausa la reproducción actual y guarda el momento actual del video.
+2.  Carga una nueva fuente de video según el formato seleccionado (DASH, HLS, BLOCKCHAIN (en el caso de Madrid)).
+3.  Restaura la reproducción, subtítulos activos y mantiene la experiencia del usuario.
 
 ### Blockchain (Theta)
 
