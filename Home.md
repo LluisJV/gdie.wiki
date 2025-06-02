@@ -124,7 +124,7 @@ El error fue corregido eliminando la configuración inválida del plugin. Tras e
 
 #### Recodificación video de Madrid
 
-Tras estos cambios, nos dimos cuenta de que aun así el video de Madrid no se podia reproducir en Firefox. Investigando vimos que era por como estaba codificado el video (no nos permitia reproducirlo con ciertos reproductores en local de nuestros pc).
+Tras estos cambios, nos dimos cuenta de que aun así el video de Madrid no se podia reproducir en Firefox. Investigando vimos que era por como estaba codificado el video (no nos permitía reproducirlo con ciertos reproductores en local de nuestros pc).
 
 Por lo tanto, el video `videoMadrid_4k.mp4` lo recodificamos para que, tras generar los manifests tanto de DASH como de HLS y del Blockchain, se fuese capaz de rerpoducir el video en todos los navegadores.
 
