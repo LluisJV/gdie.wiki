@@ -21,9 +21,8 @@
   - [Mejoras después de la presentación P3](#mejoras-después-de-la-presentación-p3)
     - [Al cambiar a HLS o Blockchain, el video seguía en DASH](#al-cambiar-a-hls-o-blockchain-el-video-seguía-en-dash)
     - [Problemas para reproducir en Firefox](#problemas-para-reproducir-en-firefox)
+    - [Recodificación video de Madrid](#recodificación-video-de-madrid)
     - [Gestión segura del API Token de Google Gemini](#gestión-segura-del-api-token-de-google-gemini)
-
-
 
 
 ## Introducción
@@ -103,7 +102,9 @@ La opción de reproducir en Blockchain solo la tenemos en el video de Madrid, da
 
 ### Mejoras después de la presentación P3
 
-Después de la presentación de la P3, se implementaron correcciones clave que permitieron que el Streaming Adaptativo (DASH/HLS) y el Streaming vía Blockchain (Theta) funcionaran correctamente en todos los navegadores. Aquí se documentan los tres problemas principales detectados y cómo fueron solucionados:
+Después de la presentación de la P3, se implementaron correcciones clave que permitieron que el Streaming Adaptativo (DASH/HLS) y el Streaming vía Blockchain (Theta) funcionaran correctamente en todos los navegadores. Aquí se documentan los tres problemas principales detectados y cómo fueron solucionados.
+
+Además, también solucionamos el problema de seguridad que teniamos con la gestión del API Token de Google Gemini
 
 #### Al cambiar a HLS o Blockchain, el video seguía en DASH
 
