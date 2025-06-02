@@ -95,10 +95,14 @@ La opción de reproducir en Blockchain solo la tenemos en el video de Madrid, da
 
 #### DASH/HLS/Blockchain funcionan correctamente en todos los navegadores
 
-Después de la presentación de la P3, se implementaron correcciones clave que permitieron que el Streaming Adaptativo (DASH/HLS) y el Streaming vía Blockchain (Theta) funcionaran correctamente en todos los navegadores. Aquí se documentan los tres problemas principales detectados y cómo fueron solucionados.
+Después de la presentación de la P3, se implementaron correcciones clave que permitieron que el Streaming Adaptativo (DASH/HLS) y el Streaming vía Blockchain (Theta) funcionaran correctamente en todos los navegadores. Aquí se documentan los tres problemas principales detectados y cómo fueron solucionados:
 
-##### Al cambiar a HLS o Blockchain, el video seguía en DASH
+    Problema 1: Al cambiar a HLS o Blockchain, el video seguía en DASH. Aunque el usuario cambiaba el formato en el selector, el reproductor seguía reproduciendo la fuente DASH porque la nueva fuente no se aplicaba correctamente.
+    Solución 1: Se revisó la función changeVideoFormat(format) para asegurarse de que la fuente se cambia con player.src(source) y ahora se espera correctamente al evento loadedmetadata antes de reanudar la reproducción y aplicar los subtítulos.
 
+    2. Carga una nueva fuente de video según el formato seleccionado (DASH, HLS, BLOCKCHAIN (en el caso de Madrid)).
+
+    3. Restaura la reproducción, subtítulos activos y mantiene la experiencia del usuario.
 
 
 ### API Tokens Google Gemini
