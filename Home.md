@@ -120,6 +120,5 @@ Anteriormente en la P2, la API key de Google Gemini estaba visible en el código
 
 Ahora la API key ya no está expuesta públicamente:
 
-    1. Se ha movido al código del servidor, donde queda protegida.
-
-    2. Las peticiones que antes iban directamente desde el navegador a Gemini, ahora pasan por el servidor antes de llegar a Gemini.
+1. Se ha movido al código del servidor, donde queda protegida.
+2. Las peticiones que antes iban directamente desde el navegador a Gemini, ahora pasan por el servidor antes de llegar a Gemini.
