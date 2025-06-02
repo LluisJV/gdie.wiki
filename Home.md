@@ -12,7 +12,14 @@
 - [Cuestionario Interactivo](#cuestionario-interactivo)
 - [Mando a Distancia](#mando-a-distancia)
 - [Mejoras después de la presentación P2](#mejoras-después-de-la-presentación-p2)
-- [Sistema de Salas para Control Remoto](#sistema-de-salas-para-control-remoto)
+  - [Sistema de Salas para Control Remoto](#sistema-de-salas-para-control-remoto)
+- [Streaming Adaptativo](#streaming-adaptativo)
+- [Blockchain (Theta)](#blockchain-theta)
+- [Mejoras después de la presentación P3](#mejoras-después-de-la-presentación-p3)
+  - [Al cambiar a HLS o Blockchain, el video seguía en DASH](#al-cambiar-a-hls-o-blockchain-el-video-seguía-en-dash)
+  - [Problemas para reproducir en Firefox](#problemas-para-reproducir-en-firefox)
+  - [Gestión segura del API Token de Google Gemini](#gestión-segura-del-api-token-de-google-gemini)
+
 
 ## Introducción
 El código de este repositorio de GitHub corresponde a una Web-App llamada 'España desde Casa', donde el usuario puede acceder a reproductores multimedias interactivos de las principales ciudades españolas (Madrid, Barcelona, Valencia y Palma) con funcionalidades de inteligencia artificial integradas.
