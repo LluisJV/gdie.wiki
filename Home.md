@@ -77,5 +77,12 @@ La selección de formato (DASH o HLS) se realiza dinámicamente desde un menú d
 
     3. Restaura la reproducción, subtítulos activos y mantiene la experiencia del usuario.
 
+### Blockchain (Theta)
+
+El reproductor permite también la reproducción de video desde la red descentralizada de Theta. Se trata de una teconlogía blockchain que actua como una infraestructura descentralizada para video y entrega de datos.
+
+En este caso, usamos una URL proporcionada por Theta Video que entrega un stream HLS (.m3u8) desde su red distribuida.
+
+La opción de reproducir en Blockchain solo la tenemos en el video de Madrid, dado que es el único video donde hemos aplicado esta tecnología.
 
 
