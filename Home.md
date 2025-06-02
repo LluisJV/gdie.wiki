@@ -59,7 +59,7 @@ Este sistema funciona mediante WebSockets, manteniendo una conexión persistente
 
 
 
-### Mejoras después de la presentación P2: 
+### Mejoras después de la presentación P2 
 
 #### Sistema de Salas para Control Remoto
 
@@ -93,6 +93,12 @@ La opción de reproducir en Blockchain solo la tenemos en el video de Madrid, da
 
 ### Mejoras después de la presentación P3
 
+#### DASH/HLS/Blockchain funcionan correctamente en todos los navegadores
+
+Después de la presentación de la P3, se implementaron correcciones clave que permitieron que el Streaming Adaptativo (DASH/HLS) y el Streaming vía Blockchain (Theta) funcionaran correctamente en todos los navegadores. Aquí se documentan los tres problemas principales detectados y cómo fueron solucionados.
+
+##### Al cambiar a HLS o Blockchain, el video seguía en DASH
 
 
 
+### API Tokens Google Gemini
