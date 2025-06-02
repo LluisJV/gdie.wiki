@@ -97,7 +97,7 @@ Después de la presentación de la P3, se implementaron correcciones clave que p
 
 Aunque el usuario cambiaba el formato en el selector, el reproductor seguía reproduciendo la fuente DASH porque la nueva fuente no se aplicaba correctamente.
 
-Para solucionarlo, se revisó la función changeVideoFormat(format) para asegurarse de que la fuente se cambia con player.src(source) y ahora se espera correctamente al evento loadedmetadata antes de reanudar la reproducción y aplicar los subtítulos.
+Para solucionarlo, se revisó la función `changeVideoFormat(format)` para asegurarse de que la fuente se cambia con `player.src(source)` y ahora se espera correctamente al evento `loadedmetadata` antes de reanudar la reproducción y aplicar los subtítulos.
 
 #### Problemas para reproducir en Firefox
 
@@ -105,7 +105,7 @@ En un inicio, el reproductor no funcionaba correctamente en Firefox debido a un 
 
     plugin "qualitySelector" does not exist
 
-La configuración del reproductor incluía el `qualitySelector: false`, que causaba un fallo al no estar el plugin cargado ni necesario. Firefox era más estricto y mostraba el error inmediatamente, impidiendo cargar correctamente el reproductor.
+La configuración del reproductor incluía el `qualitySelector: false`, que causaba un fallo al no estar el plugin cargado. En la mayoría de navegadores este fallo no daba problema en la reproducción del video, pero Firefox era más estricto y mostraba el error inmediatamente, impidiendo cargar correctamente el reproductor.
 
 El error fue corregido eliminando la configuración inválida del plugin. Tras ello, el reproductor ya funciona correctamente también en Firefox.
 
