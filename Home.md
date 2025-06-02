@@ -105,7 +105,7 @@ En un inicio, el reproductor no funcionaba correctamente en Firefox debido a un 
 
     plugin "qualitySelector" does not exist
 
-La configuración del reproductor incluía el > plugin qualitySelector: false, que causaba un fallo al no estar el plugin cargado ni necesario. Firefox era más estricto y mostraba el error inmediatamente, impidiendo cargar correctamente el reproductor.
+La configuración del reproductor incluía el `qualitySelector: false`, que causaba un fallo al no estar el plugin cargado ni necesario. Firefox era más estricto y mostraba el error inmediatamente, impidiendo cargar correctamente el reproductor.
 
 El error fue corregido eliminando la configuración inválida del plugin. Tras ello, el reproductor ya funciona correctamente también en Firefox.
 
