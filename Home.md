@@ -3,28 +3,26 @@
 ## Índice
 
 - [Introducción](#introducción)
+- [P1](#p1)
+  - [Vtts](#vtts)
+  - [Herramientas IA](#herramientas-ia)
+  - [Apis](#apis)
+  - [Calidad y formato de video](#calidad-y-formato-de-video)
+  - [Reproductor de video](#reproductor-de-video)
+  - [Text To Speech](#text-to-speech)
+- [P2](#p2)
+  - [Cuestionario Interactivo](#cuestionario-interactivo)
+  - [Mando a Distancia](#mando-a-distancia)
+  - [Mejoras después de la presentación P2](#mejoras-después-de-la-presentación-p2)
+    - [Sistema de Salas para Control Remoto](#sistema-de-salas-para-control-remoto)
+- [P3](#p3)
+  - [Streaming Adaptativo](#streaming-adaptativo)
+  - [Blockchain (Theta)](#blockchain-theta)
+  - [Mejoras después de la presentación P3](#mejoras-después-de-la-presentación-p3)
+    - [Al cambiar a HLS o Blockchain, el video seguía en DASH](#al-cambiar-a-hls-o-blockchain-el-video-seguía-en-dash)
+    - [Problemas para reproducir en Firefox](#problemas-para-reproducir-en-firefox)
+    - [Gestión segura del API Token de Google Gemini](#gestión-segura-del-api-token-de-google-gemini)
 
-### P1
-- [Vtts](#vtts)
-- [Herramientas IA](#herramientas-ia)
-- [Apis](#apis)
-- [Calidad y formato de video](#calidad-y-formato-de-video)
-- [Reproductor de video](#reproductor-de-video)
-- [Text To Speech](#text-to-speech)
-
-### P2
-- [Cuestionario Interactivo](#cuestionario-interactivo)
-- [Mando a Distancia](#mando-a-distancia)
-- [Mejoras después de la presentación P2](#mejoras-después-de-la-presentación-p2)
-  - [Sistema de Salas para Control Remoto](#sistema-de-salas-para-control-remoto)
-
-### P3
-- [Streaming Adaptativo](#streaming-adaptativo)
-- [Blockchain (Theta)](#blockchain-theta)
-- [Mejoras después de la presentación P3](#mejoras-después-de-la-presentación-p3)
-  - [Al cambiar a HLS o Blockchain, el video seguía en DASH](#al-cambiar-a-hls-o-blockchain-el-video-seguía-en-dash)
-  - [Problemas para reproducir en Firefox](#problemas-para-reproducir-en-firefox)
-  - [Gestión segura del API Token de Google Gemini](#gestión-segura-del-api-token-de-google-gemini)
 
 
 
