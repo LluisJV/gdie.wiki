@@ -85,7 +85,7 @@ Para controlar una pantalla específica, el usuario debe ingresar este código e
 ### Streaming Adaptativo
 Hemos aplicado Streaming Adaptativo en DASH y en HLS en la reproducción de vídeo para que la calidad de la misma se adapte dinámicamente a las condiciones de red del usuario.
 
-La selección de formato (DASH o HLS) se realiza dinámicamente desde un menú desplegable (#streamFormat). Al cambiar la opción, se invoca la función changeVideoFormat(format) que:
+La selección de formato (DASH o HLS) se realiza dinámicamente desde un menú desplegable `(#streamFormat)`. Al cambiar la opción, se invoca la función `changeVideoFormat(format)` que:
 
 1.  Pausa la reproducción actual y guarda el momento actual del video.
 2.  Carga una nueva fuente de video según el formato seleccionado (DASH, HLS, BLOCKCHAIN (en el caso de Madrid)).
@@ -93,9 +93,9 @@ La selección de formato (DASH o HLS) se realiza dinámicamente desde un menú d
 
 ### Blockchain (Theta)
 
-El reproductor permite también la reproducción de video desde la red descentralizada de Theta. Se trata de una teconlogía blockchain que actua como una infraestructura descentralizada para video y entrega de datos.
+El reproductor permite también la reproducción de video desde la red descentralizada de Theta. Se trata de una teconlogía Blockchain que actua como una infraestructura descentralizada para video y entrega de datos.
 
-En este caso, usamos una URL proporcionada por Theta Video que entrega un stream HLS (.m3u8) desde su red distribuida.
+En este caso, usamos una URL proporcionada por Theta Video que entrega un manifest HLS `(.m3u8)` desde su red distribuida.
 
 La opción de reproducir en Blockchain solo la tenemos en el video de Madrid, dado que es el único video donde hemos aplicado esta tecnología.
 
@@ -121,7 +121,16 @@ La configuración del reproductor incluía el `qualitySelector: false`, que caus
 
 El error fue corregido eliminando la configuración inválida del plugin. Tras ello, el reproductor ya funciona correctamente también en Firefox.
 
+#### Recodificación video de Madrid
 
+Tras estos cambios, nos dimos cuenta de que aun así el video de Madrid no se podia reproducir en Firefox. Investigando vimos que era por como estaba codificado el video (no nos permitia reproducirlo con ciertos reproductores en local de nuestros pc).
+
+Por lo tanto, el video `videoMadrid_4k.mp4` lo recodificamos para que, tras generar los manifests tanto de DASH como de HLS y del Blockchain, se fuese capaz de rerpoducir el video en todos los navegadores.
+
+Utilizamos este comando:
+`ffmpeg -i videoMadrid_4k.mp4 -c:v libx264 -profile:v high -level:v 5.1 -pix_fmt yuv420p -preset slow -crf 20 -c:a aac -b:a 128k -movflags +faststart videoMadrid_h264.mp4`
+
+Este comando de ffmpeg convierte el video a formato H.264 con perfil high y nivel 5.1, asegura un formato de píxeles compatible (yuv420p) y activa +faststart para que el video pueda reproducirse de forma progresiva desde el navegador sin necesidad de descargarlo por completo. 
 
 #### Gestión segura del API Token de Google Gemini
 
