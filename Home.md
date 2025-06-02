@@ -59,10 +59,10 @@ Este sistema funciona mediante WebSockets, manteniendo una conexión persistente
 
 
 
-## Mejoras después de la presentación P2
+### Mejoras después de la presentación P2: 
 
+#### Sistema de Salas para Control Remoto
 
-### Sistema de Salas para Control Remoto
 Se ha implementado un sistema de salas que permite emparejar controles remotos con pantallas específicas. Cada vez que se abre una página de reproducción de video, el servidor le asigna automáticamente un código único de 4 dígitos que se muestra visiblemente en la pantalla.
 Para controlar una pantalla específica, el usuario debe ingresar este código en la aplicación de control remoto. Este sistema garantiza que cada control remoto se conecte únicamente a la pantalla deseada, permitiendo que múltiples usuarios utilicen la aplicación simultáneamente sin interferencias entre ellos.
 
@@ -88,5 +88,11 @@ El reproductor permite también la reproducción de video desde la red descentra
 En este caso, usamos una URL proporcionada por Theta Video que entrega un stream HLS (.m3u8) desde su red distribuida.
 
 La opción de reproducir en Blockchain solo la tenemos en el video de Madrid, dado que es el único video donde hemos aplicado esta tecnología.
+
+
+
+### Mejoras después de la presentación P3
+
+
 
 
