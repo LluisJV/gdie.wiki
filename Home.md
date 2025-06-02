@@ -131,7 +131,7 @@ Por lo tanto, el video `videoMadrid_4k.mp4` lo recodificamos para que, tras gene
 Utilizamos este comando:
 `ffmpeg -i videoMadrid_4k.mp4 -c:v libx264 -profile:v high -level:v 5.1 -pix_fmt yuv420p -preset slow -crf 20 -c:a aac -b:a 128k -movflags +faststart videoMadrid_h264.mp4`
 
-Este comando de ffmpeg convierte el video a formato H.264 con perfil high y nivel 5.1, asegura un formato de píxeles compatible (yuv420p) y activa +faststart para que el video pueda reproducirse de forma progresiva desde el navegador sin necesidad de descargarlo por completo. 
+Este comando de ffmpeg convierte el video al formato H.264, que es el más ampliamente soportado por navegadores y dispositivos actualmente. Además, se aprovechó el comando para optimizar también el peso del video.
 
 #### Gestión segura del API Token de Google Gemini
 
