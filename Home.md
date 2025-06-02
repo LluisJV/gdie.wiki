@@ -91,17 +91,15 @@ La opción de reproducir en Blockchain solo la tenemos en el video de Madrid, da
 
 ### Mejoras después de la presentación P3
 
-#### DASH/HLS/Blockchain funcionan correctamente en todos los navegadores
-
 Después de la presentación de la P3, se implementaron correcciones clave que permitieron que el Streaming Adaptativo (DASH/HLS) y el Streaming vía Blockchain (Theta) funcionaran correctamente en todos los navegadores. Aquí se documentan los tres problemas principales detectados y cómo fueron solucionados:
 
-##### Al cambiar a HLS o Blockchain, el video seguía en DASH
+#### Al cambiar a HLS o Blockchain, el video seguía en DASH
 
 Aunque el usuario cambiaba el formato en el selector, el reproductor seguía reproduciendo la fuente DASH porque la nueva fuente no se aplicaba correctamente.
 
 Para solucionarlo, se revisó la función changeVideoFormat(format) para asegurarse de que la fuente se cambia con player.src(source) y ahora se espera correctamente al evento loadedmetadata antes de reanudar la reproducción y aplicar los subtítulos.
 
-##### Problemas para reproducir en Firefox
+#### Problemas para reproducir en Firefox
 
 En un inicio, el reproductor no funcionaba correctamente en Firefox debido a un error clave en el código JavaScript (player.js):
 
@@ -113,7 +111,7 @@ El error fue corregido eliminando la configuración inválida del plugin. Tras e
 
 
 
-##### Gestión segura del API Token de Google Gemini
+#### Gestión segura del API Token de Google Gemini
 
 Anteriormente en la P2, la API key de Google Gemini estaba visible en el código JavaScript del cliente, lo cual no era seguro dado que cualquiera con acceso a la web podía inspeccionar el código y copiar la clave.
 
