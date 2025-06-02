@@ -113,7 +113,7 @@ El error fue corregido eliminando la configuración inválida del plugin. Tras e
 
 
 
-### Gestión segura del API Token de Google Gemini
+##### Gestión segura del API Token de Google Gemini
 
 Anteriormente en la P2, la API key de Google Gemini estaba visible en el código JavaScript del cliente, lo cual no era seguro dado que cualquiera con acceso a la web podía inspeccionar el código y copiar la clave.
 
