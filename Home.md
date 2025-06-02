@@ -103,6 +103,18 @@ Aunque el usuario cambiaba el formato en el selector, el reproductor seguía rep
 
 Para solucionarlo, se revisó la función changeVideoFormat(format) para asegurarse de que la fuente se cambia con player.src(source) y ahora se espera correctamente al evento loadedmetadata antes de reanudar la reproducción y aplicar los subtítulos.
 
+##### Problemas para reproducir en Firefox
+
+En un inicio, el reproductor no funcionaba correctamente en Firefox debido a dos errores clave en el código JavaScript:
+
+    createManualQualityControl is not defined:
+    Firefox lanzaba este error porque se intentaba asignar una función (createManualQualityControl) que nunca había sido definida. Esto impedía que se completara la inicialización del reproductor.
+
+    plugin "qualitySelector" does not exist:
+    La configuración del reproductor incluía el plugin qualitySelector: false, que causaba un fallo al no estar el plugin cargado ni necesario. Firefox era más estricto y mostraba el error inmediatamente, impidiendo cargar correctamente el reproductor.
+
+Ambos errores fueron corregidos eliminando la asignación incorrecta y la configuración inválida del plugin. Tras ello, el reproductor ya funciona correctamente también en Firefox.
+
 
 
 ### API Tokens Google Gemini
